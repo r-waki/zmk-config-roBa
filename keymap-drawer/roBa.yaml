@@ -11,54 +11,54 @@ layers:
   - I
   - O
   - {t: P, h: SCROLL}
-  - {t: A, h: LCTRL}
-  - S
-  - {t: D, h: Ctl+Q}
-  - F
+  - {t: A, h: RCTRL}
+  - {t: S, h: ARROW}
+  - {t: D, h: CTRL}
+  - {t: F, h: SYMBOL}
   - G
   - TAB
   - '?'
   - H
-  - J
-  - K
-  - L
+  - {t: J, h: SYMBOL}
+  - {t: K, h: CTRL}
+  - {t: L, h: ARROW}
   - {t: '-', h: RCTRL}
   - {t: Z, h: LEFT SHIFT}
   - X
   - C
-  - V
+  - {t: V, h: '&altmac'}
   - B
   - '!'
   - RIGHT ALT
-  - N
+  - {t: N, h: '&altmac'}
   - M
   - ','
   - .
   - {t: _, h: RIGHT SHIFT}
-  - {t: _, h: BLUETOOTH}
+  - {t: ;, h: BLUETOOTH}
   - LEFT WIN
   - LEFT ALT
-  - {t: '&to_layer_0 LANGUAGE_2', h: ARROW}
-  - {t: SPACE, h: SYMBOL}
-  - {t: '&to_layer_0 LANGUAGE_1', h: SCROLL}
-  - BACKSPACE
-  - {t: '&to_layer_0 ENTER', h: NUM}
+  - {t: INT MUHENKAN, h: ARROW}
+  - {t: SPACE, h: NUM}
+  - {t: BACKSPACE, h: SCROLL}
+  - INT HENKAN
+  - ENTER
   - ESCAPE
   ARROW:
-  - {t: ▽, type: trans}
-  - '='
-  - '#'
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - Sft+TAB
+  - TAB
+  - ESCAPE
   - HOME
-  - PAGE UP
-  - ''''
-  - '"'
-  - '|'
-  - '!'
-  - '&'
-  - PAGE DOWN
   - END
+  - F2
+  - PAGE UP
+  - {t: ▽, type: trans}
+  - BACKSPACE
+  - DELETE
+  - {t: ▽, type: trans}
+  - {type: held}
+  - PAGE DOWN
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -66,106 +66,194 @@ layers:
   - DOWN
   - UP
   - RIGHT ARROW
-  - '@'
+  - RET
+  - Ctl+F4
+  - Alt+F4
+  - Alt+DOWN ARROW
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - DEL
   - {t: ▽, type: trans}
-  - /
-  - ':'
-  - ;
-  - $
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  CTRL:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - Ctl+Y
+  - Ctl+PAGE UP
+  - Ctl+Sft+L
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: Ctl+PAGE DOWN, type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - Ctl+LEFT
+  - Ctl+DOWN ARROW
+  - Ctl+UP ARROW
+  - Ctl+RIGHT
+  - Ctl+ENTER
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - Ctl+N
+  - {t: ▽, type: trans}
+  - Ctl++
+  - Ctl+-
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  CTRL-SHIFT:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - Sft+Ctl+HOME
+  - Sft+Ctl+END
+  - {t: ▽, type: trans}
+  - Ctl+Sft+PAGE UP
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: held}
+  - {t: Sft+Ctl+PAGE DOWN, type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - Ctl+Sft+LEFT
+  - Ctl+Sft+DOWN ARROW
+  - Sft+Ctl+UP ARROW
+  - Ctl+Sft+RIGHT
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  SYMBOL:
+  - '`'
+  - <
+  - '>'
+  - '-'
+  - '|'
+  - $
+  - '['
+  - ']'
+  - '{'
+  - '}'
+  - '!'
+  - '*'
+  - /
+  - {t: '=', type: held}
+  - '&'
+  - VOLUME UP
+  - {t: ▽, type: trans}
+  - '#'
+  - (
+  - )
+  - '"'
+  - ''''
+  - '~'
+  - +
+  - _
+  - '?'
+  - '%'
+  - VOLUME DOWN
+  - {t: ▽, type: trans}
+  - '@'
+  - ':'
+  - ','
+  - .
+  - \
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   NUM:
-  - '1'
-  - '2'
-  - '3'
-  - '4'
-  - '5'
   - {t: ▽, type: trans}
-  - F1
-  - F2
-  - F3
-  - F4
-  - '6'
+  - F12
+  - F11
+  - F10
+  - F9
+  - {t: ▽, type: trans}
   - '7'
   - '8'
   - '9'
-  - '0'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - F5
-  - F6
-  - F7
   - F8
-  - +
-  - '-'
-  - '*'
-  - /
-  - '='
-  - {t: ▽, type: trans}
-  - RIGHT ALT
-  - {t: ▽, type: trans}
-  - F9
-  - F10
-  - F11
-  - F12
-  - '~'
-  - ':'
-  - LEFT ALT
+  - F7
+  - F6
+  - F5
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {type: held}
-  - {t: ▽, type: trans}
-  SYMBOL:
-  - {t: ▽, type: trans}
+  - '4'
+  - '5'
+  - '6'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - F4
+  - F3
+  - F2
+  - F1
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - <
-  - '['
-  - '{'
-  - (
-  - {t: ▽, type: trans}
-  - VOLUME UP
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - )
-  - '}'
-  - ']'
-  - '>'
-  - '*'
-  - ^
-  - '`'
-  - \
-  - {t: ▽, type: trans}
-  - VOLUME DOWN
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - /
-  - ':'
-  - ;
+  - '0'
+  - '1'
+  - '2'
+  - '3'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -196,7 +284,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - '&mkp MB1'
-  - '&mkp MB3'
+  - {t: ▽, type: trans}
   - '&mkp MB2'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -308,3 +396,52 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - BT CLR ALL
+  SWITCHWINDOW:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '7'
+  - '8'
+  - '9'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - TAB
+  - Sft+TAB
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '4'
+  - '5'
+  - '6'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '0'
+  - '1'
+  - '2'
+  - '3'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+combos:
+- p: [11, 12]
+  k: CTRL-SHIFT
+- p: [20, 19]
+  k: CTRL-SHIFT
