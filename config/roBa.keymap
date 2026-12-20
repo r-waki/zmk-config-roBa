@@ -28,7 +28,19 @@
 &mkp_input_listener { input-processors = <&automouse_temp_layer 4 700>; };
 
 / {
-    combos { compatible = "zmk,combos"; };
+    combos {
+        compatible = "zmk,combos";
+
+        ctrl-shift-left {
+            bindings = <&mo 3>;
+            key-positions = <11 12>;
+        };
+
+        ctrl-shift-right {
+            bindings = <&mo 3>;
+            key-positions = <20 19>;
+        };
+    };
 
     macros {
         altmac: altmac {
@@ -36,10 +48,10 @@
             #binding-cells = <0>;
             bindings =
                 <&macro_press>,
-                <&kp RIGHT_ALT &mo 8>,
+                <&kp RIGHT_ALT &mo 9>,
                 <&macro_pause_for_release>,
                 <&macro_release>,
-                <&kp RIGHT_ALT &mo 8>;
+                <&kp RIGHT_ALT &mo 9>;
 
             label = "ALTMAC";
         };
@@ -62,10 +74,10 @@
 
         default_layer {
             bindings = <
-&mt LS(LCTRL) Q   &kp W         &kp E         &kp R             &kp T                                      &kp Y          &kp U    &kp I      &kp O    &lt 6 P
-&mt RCTRL A       &lt 1 S       &lt 2 D       &lt 3 F           &kp G        &kp TAB       &kp QUESTION    &kp H          &lt 3 J  &lt 2 K    &lt 1 L  &mt RCTRL MINUS
-&mt LEFT_SHIFT Z  &kp X         &kp C         &hold_alt 0 V     &kp B        &kp EXCL      &kp RIGHT_ALT   &hold_alt 0 N  &kp M    &kp COMMA  &kp DOT  &mt RIGHT_SHIFT UNDER
-&lt 7 UNDER       &kp LEFT_WIN  &kp LEFT_ALT  &kp INT_MUHENKAN  &lt 3 SPACE  &none         &kp INT_HENKAN  &none                                       &kp ESCAPE
+&mt LS(LCTRL) Q   &kp W         &kp E         &kp R               &kp T                                             &kp Y          &kp U    &kp I      &kp O    &lt 7 P
+&mt RCTRL A       &lt 1 S       &lt 2 D       &lt 4 F             &kp G        &kp TAB              &kp QUESTION    &kp H          &lt 4 J  &lt 2 K    &lt 1 L  &mt RCTRL MINUS
+&mt LEFT_SHIFT Z  &kp X         &kp C         &hold_alt 0 V       &kp B        &kp EXCL             &kp RIGHT_ALT   &hold_alt 0 N  &kp M    &kp COMMA  &kp DOT  &mt RIGHT_SHIFT UNDER
+&lt 8 SEMICOLON   &kp LEFT_WIN  &kp LEFT_ALT  &lt 1 INT_MUHENKAN  &lt 5 SPACE  &lt 7 BACKSPACE      &kp INT_HENKAN  &kp ENTER                                   &kp ESCAPE
             >;
 
             sensor-bindings = <&inc_dec_kp PG_UP PAGE_DOWN>;
@@ -73,10 +85,10 @@
 
         ARROW {
             bindings = <
-&kp LS(TAB)  &kp TAB  &kp ESCAPE     &kp HOME  &kp END                      &kp F2    &kp PAGE_UP  &trans  &kp BACKSPACE    &kp DELETE
-&trans       &trans   &kp PAGE_DOWN  &kp END   &trans   &trans      &trans  &kp LEFT  &kp DOWN     &kp UP  &kp RIGHT_ARROW  &kp RET
-&trans       &trans   &trans         &trans    &trans   &trans      &trans  &trans    &trans       &trans  &trans           &trans
-&trans       &trans   &trans         &trans    &trans   &trans      &trans  &trans                                          &trans
+&kp LS(TAB)  &kp TAB     &kp ESCAPE          &kp HOME  &kp END                      &kp F2    &kp PAGE_UP  &trans  &kp BACKSPACE    &kp DELETE
+&trans       &trans      &kp PAGE_DOWN       &trans    &trans   &trans      &trans  &kp LEFT  &kp DOWN     &kp UP  &kp RIGHT_ARROW  &kp RET
+&kp RC(F4)   &kp LA(F4)  &kp LA(DOWN_ARROW)  &trans    &trans   &trans      &trans  &trans    &trans       &trans  &trans           &trans
+&trans       &trans      &trans              &trans    &trans   &trans      &trans  &trans                                          &trans
             >;
 
             sensor-bindings = <&inc_dec_kp LC(PAGE_UP) LC(PAGE_DOWN)>;
@@ -88,6 +100,15 @@
 &trans  &trans  &kp LC(PAGE_DOWN)  &trans  &trans  &trans      &trans  &kp RC(LEFT)  &kp RC(DOWN_ARROW)  &kp RC(UP_ARROW)  &kp RC(RIGHT)  &kp RC(ENTER)
 &trans  &trans  &trans             &trans  &trans  &trans      &trans  &kp RC(N)     &trans              &kp RC(PLUS)      &kp RC(MINUS)  &trans
 &trans  &trans  &trans             &trans  &trans  &trans      &trans  &trans                                                             &trans
+            >;
+        };
+
+        CTRL-SHIFT {
+            bindings = <
+&trans  &trans  &trans                 &kp LS(LC(HOME))  &kp LS(LC(END))                      &trans            &kp RC(RS(PAGE_UP))     &trans                &trans             &trans
+&trans  &trans  &kp LS(LC(PAGE_DOWN))  &trans            &trans           &trans      &trans  &kp RC(RS(LEFT))  &kp RC(RS(DOWN_ARROW))  &kp RS(RC(UP_ARROW))  &kp RC(RS(RIGHT))  &trans
+&trans  &trans  &trans                 &trans            &trans           &trans      &trans  &trans            &trans                  &trans                &trans             &trans
+&trans  &trans  &trans                 &trans            &trans           &trans      &trans  &trans                                                                             &trans
             >;
         };
 
