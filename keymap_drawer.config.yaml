@@ -1,0 +1,22 @@
+parse_config:
+  raw_binding_map:
+    "&kp LS(LEFT_BRACKET)": "`"
+    "&kp LS(INT_YEN)": "|"
+    "&kp RIGHT_BRACKET": "["
+    "&kp BSLH": "]"
+    "&kp LS(RIGHT_BRACKET)": "{"
+    "&kp LS(BSLH)": "}"
+    "&kp LS(SQT)": "*"
+    "&kp LS(MINUS)": "="
+    "&kp LS(N6)": "&"
+    "&kp LS(N8)": "("
+    "&kp LS(N9)": ")"
+    "&kp LS(N2)": '"'
+    "&kp LS(N7)": "'"
+    "&kp LS(EQUAL)": "~"
+    "&kp LS(SEMICOLON)": "+"
+    "&kp LS(INT_RO)": "_"
+    "&kp LEFT_BRACKET": "@"
+    "&kp SQT": ":"
+    "&kp INT_RO": "\\"
+    "&kp RC(LS(SEMICOLON))": "Ctl++"

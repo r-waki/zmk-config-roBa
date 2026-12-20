@@ -17,7 +17,7 @@
 &trackball_listener {
     status = "okay";
     device = <&trackball>;
-    input-processors = <&automouse_temp_layer 4 700>;
+    input-processors = <&automouse_temp_layer 6 700>;
 };
 
 &pinctrl {

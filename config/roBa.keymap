@@ -10,7 +10,7 @@
 };
 
 &trackball {
-    scroll-layers = <5>;
+    scroll-layers = <7>;
 
     // arrows {
     //     layers = <3>;
@@ -25,7 +25,7 @@
     // };
 };
 
-&mkp_input_listener { input-processors = <&automouse_temp_layer 4 700>; };
+&mkp_input_listener { input-processors = <&automouse_temp_layer 6 700>; };
 
 / {
     combos {
@@ -76,7 +76,7 @@
             bindings = <
 &mt LS(LCTRL) Q   &kp W         &kp E         &kp R               &kp T                                             &kp Y          &kp U    &kp I      &kp O    &lt 7 P
 &mt RCTRL A       &lt 1 S       &lt 2 D       &lt 4 F             &kp G        &kp TAB              &kp QUESTION    &kp H          &lt 4 J  &lt 2 K    &lt 1 L  &mt RCTRL MINUS
-&mt LEFT_SHIFT Z  &kp X         &kp C         &hold_alt 0 V       &kp B        &kp EXCL             &kp RIGHT_ALT   &hold_alt 0 N  &kp M    &kp COMMA  &kp DOT  &mt RIGHT_SHIFT UNDER
+&mt LEFT_SHIFT Z  &kp X         &kp C         &hold_alt 0 V       &kp B        &kp EXCL             &kp RIGHT_ALT   &hold_alt 0 N  &kp M    &kp COMMA  &kp DOT  &mt RIGHT_SHIFT LS(INT_RO)
 &lt 8 SEMICOLON   &kp LEFT_WIN  &kp LEFT_ALT  &lt 1 INT_MUHENKAN  &lt 5 SPACE  &lt 7 BACKSPACE      &kp INT_HENKAN  &kp ENTER                                   &kp ESCAPE
             >;
 
@@ -98,7 +98,7 @@
             bindings = <
 &trans  &trans  &trans             &trans  &trans                      &kp RC(Y)     &kp RC(PAGE_UP)     &kp RC(RS(L))     &trans         &trans
 &trans  &trans  &kp LC(PAGE_DOWN)  &trans  &trans  &trans      &trans  &kp RC(LEFT)  &kp RC(DOWN_ARROW)  &kp RC(UP_ARROW)  &kp RC(RIGHT)  &kp RC(ENTER)
-&trans  &trans  &trans             &trans  &trans  &trans      &trans  &kp RC(N)     &trans              &kp RC(PLUS)      &kp RC(MINUS)  &trans
+&trans  &trans  &trans             &trans  &trans  &trans      &trans  &kp RC(N)     &trans              &kp RC(LS(SEMICOLON))  &kp RC(MINUS)  &trans
 &trans  &trans  &trans             &trans  &trans  &trans      &trans  &trans                                                             &trans
             >;
         };
@@ -114,10 +114,10 @@
 
         SYMBOL {
             bindings = <
-&kp GRAVE  &kp LESS_THAN  &kp GREATER_THAN  &kp MINUS     &kp PIPE                                      &kp DOLLAR  &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &kp LEFT_BRACE     &kp RIGHT_BRACE
-&kp EXCL   &kp ASTRK      &kp SLASH         &kp EQUAL     &kp AMPERSAND  &kp C_VOLUME_UP        &trans  &kp HASH    &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp DOUBLE_QUOTES  &kp SINGLE_QUOTE
-&kp TILDE  &kp PLUS       &kp UNDER         &kp QUESTION  &kp PERCENT    &kp C_VOLUME_DOWN      &trans  &kp AT      &kp COLON             &kp COMMA              &kp PERIOD         &kp BSLH
-&trans     &trans         &trans            &trans        &trans         &trans                 &trans  &trans                                                                      &trans
+&kp LS(LEFT_BRACKET)  &kp LESS_THAN      &kp GREATER_THAN  &kp MINUS      &kp LS(INT_YEN)                                &kp DOLLAR        &kp RIGHT_BRACKET  &kp BSLH    &kp LS(RIGHT_BRACKET)  &kp LS(BSLH)
+&kp EXCL              &kp LS(SQT)        &kp SLASH         &kp LS(MINUS)  &kp LS(N6)       &kp C_VOLUME_UP    &trans     &kp HASH          &kp LS(N8)         &kp LS(N9)  &kp LS(N2)             &kp LS(N7)
+&kp LS(EQUAL)         &kp LS(SEMICOLON)  &kp LS(INT_RO)    &kp QUESTION   &kp PERCENT      &kp C_VOLUME_DOWN  &trans     &kp LEFT_BRACKET  &kp SQT            &kp COMMA   &kp PERIOD             &kp INT_RO
+&trans                &trans             &trans            &trans         &trans           &trans             &trans     &trans                                                                         &trans
             >;
         };
 
